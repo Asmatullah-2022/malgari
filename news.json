@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:02:14Z",
+ "updated": "2026-12-05T10:29:10Z",
  "source": "https://kpese.gov.pk",
  "count": 30,
  "items": [
@@ -160,18 +160,6 @@
    "cat": "Initiative"
   },
   {
-   "title": "District Education Plan",
-   "url": "https://kpese.gov.pk/district-education-plan/",
-   "date": "2026-05-30",
-   "cat": "Initiative"
-  },
-  {
-   "title": "District Performance Scorecard",
-   "url": "https://kpese.gov.pk/district-performance-scorecard/",
-   "date": "2026-05-30",
-   "cat": "Initiative"
-  },
-  {
    "title": "Education Monitoring Authority",
    "url": "https://kpese.gov.pk/education-monitoring-authority/",
    "date": "2026-05-30",
@@ -180,6 +168,18 @@
   {
    "title": "School Bag Weight Limit (Halka Basta Act-2020)",
    "url": "https://kpese.gov.pk/school-bag-weight-limit-halka-basta-act-2020/",
+   "date": "2026-05-30",
+   "cat": "Initiative"
+  },
+  {
+   "title": "Capacity Building of DEO Offices",
+   "url": "https://kpese.gov.pk/capacity-building-of-deo-offices/",
+   "date": "2026-05-30",
+   "cat": "Initiative"
+  },
+  {
+   "title": "District Education Plan",
+   "url": "https://kpese.gov.pk/district-education-plan/",
    "date": "2026-05-30",
    "cat": "Initiative"
   }
