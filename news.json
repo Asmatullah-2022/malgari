@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-06T10:11:21Z",
+ "updated": "2026-12-07T11:19:16Z",
  "source": "https://kpese.gov.pk",
  "count": 30,
  "items": [
+  {
+   "title": "POSTING OF CHAIRMAN (BPS-20) BOARDS OF INTERMEDIATE & SECONDARY EDUCATION PESHAWAR",
+   "url": "https://kpese.gov.pk/posting-of-chairman-bps-20-boards-of-intermediate-secondary-education-peshawar/",
+   "date": "2026-12-07",
+   "cat": "Careers"
+  },
   {
    "title": "FINAL SENIORITY LIST OF LIBRARIANS BS-17 (MALE) E&SE DEPARTMENT KPK AS STOOD ON 09-10-2026",
    "url": "https://kpese.gov.pk/final-seniority-list-of-librarians-bs-17-male-ese-department-kpk-as-stood-on-09-10-2026/",
@@ -142,6 +148,12 @@
    "cat": "Seniority"
   },
   {
+   "title": "E-Notification",
+   "url": "https://kpese.gov.pk/e-notification/",
+   "date": "2026-05-30",
+   "cat": "Initiative"
+  },
+  {
    "title": "School Self Reporting (SSR)",
    "url": "https://kpese.gov.pk/school-self-reporting-ssr/",
    "date": "2026-05-30",
@@ -150,12 +162,6 @@
   {
    "title": "E-Transfer Plus Policy 2026",
    "url": "https://kpese.gov.pk/e-transfer-plus-policy-2026/",
-   "date": "2026-05-30",
-   "cat": "Initiative"
-  },
-  {
-   "title": "E-Notification",
-   "url": "https://kpese.gov.pk/e-notification/",
    "date": "2026-05-30",
    "cat": "Initiative"
   },
@@ -174,12 +180,6 @@
   {
    "title": "School Bag Weight Limit (Halka Basta Act-2020)",
    "url": "https://kpese.gov.pk/school-bag-weight-limit-halka-basta-act-2020/",
-   "date": "2026-05-30",
-   "cat": "Initiative"
-  },
-  {
-   "title": "Capacity Building of DEO Offices",
-   "url": "https://kpese.gov.pk/capacity-building-of-deo-offices/",
    "date": "2026-05-30",
    "cat": "Initiative"
   }
