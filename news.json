@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:38:50Z",
+ "updated": "2026-12-24T08:39:18Z",
  "source": "https://kpese.gov.pk",
  "count": 30,
  "items": [
@@ -148,6 +148,12 @@
    "cat": "Seniority"
   },
   {
+   "title": "E-Notification",
+   "url": "https://kpese.gov.pk/e-notification/",
+   "date": "2026-05-30",
+   "cat": "Initiative"
+  },
+  {
    "title": "School Self Reporting (SSR)",
    "url": "https://kpese.gov.pk/school-self-reporting-ssr/",
    "date": "2026-05-30",
@@ -160,26 +166,20 @@
    "cat": "Initiative"
   },
   {
-   "title": "E-Notification",
-   "url": "https://kpese.gov.pk/e-notification/",
-   "date": "2026-05-30",
-   "cat": "Initiative"
-  },
-  {
    "title": "Integrated Education Management Information System (iEMIS)",
    "url": "https://kpese.gov.pk/integrated-education-management-information-system-iemis/",
    "date": "2026-05-30",
    "cat": "Initiative"
   },
   {
-   "title": "Capacity Building of DEO Offices",
-   "url": "https://kpese.gov.pk/capacity-building-of-deo-offices/",
+   "title": "Education Monitoring Authority",
+   "url": "https://kpese.gov.pk/education-monitoring-authority/",
    "date": "2026-05-30",
    "cat": "Initiative"
   },
   {
-   "title": "District Education Plan",
-   "url": "https://kpese.gov.pk/district-education-plan/",
+   "title": "School Bag Weight Limit (Halka Basta Act-2020)",
+   "url": "https://kpese.gov.pk/school-bag-weight-limit-halka-basta-act-2020/",
    "date": "2026-05-30",
    "cat": "Initiative"
   }
