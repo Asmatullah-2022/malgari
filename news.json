@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-28T09:38:31Z",
+ "updated": "2026-12-29T09:22:35Z",
  "source": "https://kpese.gov.pk",
  "count": 30,
  "items": [
+  {
+   "title": "Recruitment Policy 24.12.2026 for Initial recruitment of teachers of BS-12 to BS-15",
+   "url": "https://kpese.gov.pk/notification-recruitment-policy-24-12-2026-for-initial-recruitment-of-teachers-of-bs-12-to-bs-15/",
+   "date": "2026-12-29",
+   "cat": "Notification"
+  },
   {
    "title": "SCHEDULE OF WINTER VACATIONS FOR THE ACADEMIC YEAR 2026-27 FOR ALL PUBLIC AND PRIVATE EDUCATIONAL INSTITUTIONS OF KHYBER PAKHTUNKHWA",
    "url": "https://kpese.gov.pk/schedule-of-winter-vacations-for-the-academic-year-2026-27-for-all-public-and-private-educational-institutions-of-khyber-pakhtunkhwa/",
@@ -82,12 +88,6 @@
    "cat": "Notification"
   },
   {
-   "title": "Transfer/Posting of Management Cadre Officers",
-   "url": "https://kpese.gov.pk/transfer-posting-of-management-cadre-officers/",
-   "date": "2026-08-24",
-   "cat": "Notification"
-  },
-  {
    "title": "Advertisement – RFP InterTech in E&SED KP",
    "url": "https://kpese.gov.pk/advertisement-rfp-intertech-in-esed-kp/",
    "date": "2026-08-21",
@@ -148,12 +148,6 @@
    "cat": "Seniority"
   },
   {
-   "title": "School Self Reporting (SSR)",
-   "url": "https://kpese.gov.pk/school-self-reporting-ssr/",
-   "date": "2026-05-30",
-   "cat": "Initiative"
-  },
-  {
    "title": "E-Transfer Policy 2026",
    "url": "https://kpese.gov.pk/e-transfer-plus-policy-2026/",
    "date": "2026-05-30",
@@ -166,20 +160,26 @@
    "cat": "Initiative"
   },
   {
+   "title": "School Self Reporting (SSR)",
+   "url": "https://kpese.gov.pk/school-self-reporting-ssr/",
+   "date": "2026-05-30",
+   "cat": "Initiative"
+  },
+  {
    "title": "Integrated Education Management Information System (iEMIS)",
    "url": "https://kpese.gov.pk/integrated-education-management-information-system-iemis/",
    "date": "2026-05-30",
    "cat": "Initiative"
   },
   {
-   "title": "Capacity Building of DEO Offices",
-   "url": "https://kpese.gov.pk/capacity-building-of-deo-offices/",
+   "title": "Education Monitoring Authority",
+   "url": "https://kpese.gov.pk/education-monitoring-authority/",
    "date": "2026-05-30",
    "cat": "Initiative"
   },
   {
-   "title": "District Education Plan",
-   "url": "https://kpese.gov.pk/district-education-plan/",
+   "title": "School Bag Weight Limit (Halka Basta Act-2020)",
+   "url": "https://kpese.gov.pk/school-bag-weight-limit-halka-basta-act-2020/",
    "date": "2026-05-30",
    "cat": "Initiative"
   }
