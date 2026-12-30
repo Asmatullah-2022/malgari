@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:22:35Z",
+ "updated": "2026-12-30T09:12:26Z",
  "source": "https://kpese.gov.pk",
  "count": 30,
  "items": [
@@ -148,6 +148,12 @@
    "cat": "Seniority"
   },
   {
+   "title": "School Self Reporting (SSR)",
+   "url": "https://kpese.gov.pk/school-self-reporting-ssr/",
+   "date": "2026-05-30",
+   "cat": "Initiative"
+  },
+  {
    "title": "E-Transfer Policy 2026",
    "url": "https://kpese.gov.pk/e-transfer-plus-policy-2026/",
    "date": "2026-05-30",
@@ -156,12 +162,6 @@
   {
    "title": "E-Notification",
    "url": "https://kpese.gov.pk/e-notification/",
-   "date": "2026-05-30",
-   "cat": "Initiative"
-  },
-  {
-   "title": "School Self Reporting (SSR)",
-   "url": "https://kpese.gov.pk/school-self-reporting-ssr/",
    "date": "2026-05-30",
    "cat": "Initiative"
   },
