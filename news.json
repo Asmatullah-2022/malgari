@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-31T09:12:52Z",
+ "updated": "2027-01-01T09:36:47Z",
  "source": "https://kpese.gov.pk",
  "count": 30,
  "items": [
+  {
+   "title": "E-transfer policy 2026",
+   "url": "https://kpese.gov.pk/e-transfer-policy-2026/",
+   "date": "2026-12-31",
+   "cat": "Notification"
+  },
   {
    "title": "Recruitment Policy 24.12.2026 for Initial recruitment of teachers of BS-12 to BS-15",
    "url": "https://kpese.gov.pk/notification-recruitment-policy-24-12-2026-for-initial-recruitment-of-teachers-of-bs-12-to-bs-15/",
@@ -80,12 +86,6 @@
    "url": "https://kpese.gov.pk/advertisement-for-info-deptt-kp/",
    "date": "2026-09-25",
    "cat": "Tender"
-  },
-  {
-   "title": "INVITATION TO GRACE THE INTERNATIONAL LITERACY DAY (ILD) 2026 CELELEBRATION AS CHIEF GUEST",
-   "url": "https://kpese.gov.pk/invitation-to-grace-the-international-literacy-day-ild-2026-celelebration-as-chief-guest/",
-   "date": "2026-09-07",
-   "cat": "Notification"
   },
   {
    "title": "Advertisement – RFP InterTech in E&SED KP",
@@ -172,14 +172,14 @@
    "cat": "Initiative"
   },
   {
-   "title": "District Performance Scorecard",
-   "url": "https://kpese.gov.pk/district-performance-scorecard/",
+   "title": "District Education Plan",
+   "url": "https://kpese.gov.pk/district-education-plan/",
    "date": "2026-05-30",
    "cat": "Initiative"
   },
   {
-   "title": "Education Monitoring Authority",
-   "url": "https://kpese.gov.pk/education-monitoring-authority/",
+   "title": "District Performance Scorecard",
+   "url": "https://kpese.gov.pk/district-performance-scorecard/",
    "date": "2026-05-30",
    "cat": "Initiative"
   }
